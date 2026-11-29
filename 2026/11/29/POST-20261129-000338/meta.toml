@@ -1,0 +1,15 @@
+kind = "post"
+post_id = "POST-20261129-000338"
+draft_id = "DRAFT-20261129-000338"
+subject = "Euclyd and Titania from Axelera AI"
+created_at = "2026-11-29T15:46:33.612115589+01:00"
+model = "load=short-load/cite+web+x | draft=ollama/qwen3.5:9b"
+tokens_in = 15727
+tokens_out = 295
+sources = [
+  "https://ioplus.nl/en/posts/axelera-ai-in-talks-to-raise-400-million-more-",
+  "https://bsky.app/intent/compose",
+  "https://mastodon.social/share",
+  "https://www.threads.net/intent/post",
+  "https://wa.me",
+]
