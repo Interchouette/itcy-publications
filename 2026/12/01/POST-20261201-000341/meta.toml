@@ -1,0 +1,14 @@
+kind = "post"
+post_id = "POST-20261201-000341"
+draft_id = "DRAFT-20261201-000341"
+subject = "QuixiAI NVDRIVER an NVIDIA driver in Rust rebuilt with AI"
+created_at = "2026-12-01T07:27:47.260370061+01:00"
+model = "load=short-load/cite+web+x | draft=ollama/qwen3.5:9b"
+tokens_in = 16168
+tokens_out = 299
+sources = [
+  "https://free-linux.com/articles/nvdriver-0-1",
+  "https://www.latostadora.com/shop/linuxgratis",
+  "https://carrero.es",
+  "https://claude.ai/new",
+]
