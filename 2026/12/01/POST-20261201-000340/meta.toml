@@ -1,0 +1,15 @@
+kind = "post"
+post_id = "POST-20261201-000340"
+draft_id = "DRAFT-20261201-000340"
+subject = "Cursor is now Grok Build *Grok Build retained Electron and Node.js did not announce replacing Electron or Chromium to Rust or Tauri*"
+created_at = "2026-12-01T04:50:26.142988001+01:00"
+model = "load=ollama/qwen3.5:9b | draft=ollama/qwen3.5:9b"
+tokens_in = 16257
+tokens_out = 600
+sources = [
+  "https://www.gate.com/news/detail/cursor-renamed-grok-build-as-spacex-integrates-coding-app-25979664",
+  "https://letsdatascience.com/news/spacexsi-renames-cursor-as-grok-build-rewrites-agents-window-3a1a7912",
+  "https://www.unite.ai/spacexsi-unifies-cursor-and-grok-build-around-a-new-agents-window/",
+  "https://forum.cursor.com/t/cursor-is-now-grok-build/179623",
+  "https://x.com/build/status/2127470300136964424",
+]
