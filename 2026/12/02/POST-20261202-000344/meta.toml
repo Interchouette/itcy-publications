@@ -1,0 +1,14 @@
+kind = "post"
+post_id = "POST-20261202-000344"
+draft_id = "DRAFT-20261202-000344"
+subject = "beta of Laravel Rust remind that Interchouette has ported Symfony in Rust as well https://serenade.rs/"
+created_at = "2026-12-02T15:14:41.613843782+01:00"
+model = "rework=ollama/qwen3.5:9b"
+tokens_in = 7649
+tokens_out = 204
+sources = [
+  "https://serenade.rs",
+  "https://docs.serenade.rs",
+  "https://myfeed.serenade.rs",
+  "https://rust.contact",
+]
