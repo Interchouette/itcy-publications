@@ -1,0 +1,13 @@
+kind = "post"
+post_id = "POST-20261204-000347"
+draft_id = "DRAFT-20261204-000347"
+subject = "ApeCoin dropped 18% on the day after an attacker manipulated their own ApeCoin balance to inflate 1 APE into 268 million APE."
+created_at = "2026-12-04T14:48:16.004404573+01:00"
+model = "load=short-load/cite+web+x | draft=ollama/qwen3.5:9b"
+tokens_in = 17115
+tokens_out = 224
+sources = [
+  "https://cointelegraph.com/news/apecoin-drops-18-after-exploiter-turns-1-ape-into-99m",
+  "https://telegram.me/cointelegraph",
+  "https://www.gate.com/news/detail/apecoin-exploit-converts-1-ape-to-268-million-triggers-18-price-drop-26042044",
+]
