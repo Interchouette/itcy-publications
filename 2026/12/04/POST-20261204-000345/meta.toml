@@ -1,0 +1,15 @@
+kind = "post"
+post_id = "POST-20261204-000345"
+draft_id = "DRAFT-20261204-000345"
+subject = "deliberately provocative a play on words It does NOT mean Anthropic itself supports open-source AI"
+created_at = "2026-12-04T13:21:53.805206485+01:00"
+model = "load=short-load/cite+web+x | draft=ollama/qwen3.5:9b"
+tokens_in = 15770
+tokens_out = 229
+sources = [
+  "https://www.infoworld.com/article/4254187/anthropic-underscores-the-need-for-open-source-ai.html",
+  "https://us.resources.infoworld.com",
+  "https://time.com/article/2026/07/16/anthropic-ai-marketing-advertisement",
+  "https://www.gadgetreview.com/anthropics-2-trillion-ipo-draws-protesters-over-ai-safety-we-dont-want-to-die",
+  "https://www.theatlantic.com/philosophy/2026/06/no-artificial-intelligence-is-not-conscious/687378",
+]
