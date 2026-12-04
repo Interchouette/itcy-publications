@@ -1,0 +1,15 @@
+kind = "post"
+post_id = "POST-20261204-000346"
+draft_id = "DRAFT-20261204-000346"
+subject = "AWS’s Strands team has open-sourced Strands Factory, a reference architecture for a software factory built on the Strands Harness and Harness SDK. Arron Bailiss and Murat Kaan Meral describe it as an autonomous agent system for day-to-day engineering work such as triaging issues, reproducing bugs, writing fixes, reviewing pull requests and scheduled codebase hygiene."
+created_at = "2026-12-04T14:11:37.737537657+01:00"
+model = "load=short-load/cite+web+x | draft=ollama/qwen3.5:9b"
+tokens_in = 15353
+tokens_out = 281
+sources = [
+  "https://www.infoq.com/news/2026/12/aws-strands-rust-preview",
+  "https://events.infoq.com",
+  "https://certification.qconferences.com/high-performing-teams",
+  "https://spreadprivacy.com",
+  "https://x.com/PromptsLabMX/status/2128839097313624314",
+]
