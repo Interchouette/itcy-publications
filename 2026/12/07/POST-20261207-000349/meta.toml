@@ -1,0 +1,15 @@
+kind = "post"
+post_id = "POST-20261207-000349"
+draft_id = "DRAFT-20261207-000349"
+subject = "Vulnerable versions’ credential consent mechanisms could allow malicious third-party AI agent kits to bypass approval and expose dev secrets to attackers."
+created_at = "2026-12-07T16:54:37.483769287+01:00"
+model = "load=short-load/cite+web+x | draft=ollama/qwen3.5:9b"
+tokens_in = 16053
+tokens_out = 232
+sources = [
+  "https://www.infoworld.com/article/4255675/docker-flaw-lets-anthropic-openai-github-keys-slip-past-sandboxes-2.html",
+  "https://us.resources.infoworld.com",
+  "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates",
+  "https://labs.cloudsecurityalliance.org/research/csa-research-note-mcp-ai-coding-assistant-credential-theft-2",
+  "https://cybersecuritynews.com/docker-sandboxes-vulnerability",
+]
