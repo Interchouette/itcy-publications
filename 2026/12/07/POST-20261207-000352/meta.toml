@@ -1,0 +1,15 @@
+kind = "post"
+post_id = "POST-20261207-000352"
+draft_id = "DRAFT-20261207-000352"
+subject = "Nvidia's CEO conceded chips were being smuggled into China, as Elizabeth Warren accused him of lying to Congress and Trump hedged his support."
+created_at = "2026-12-07T18:17:43.040674210+01:00"
+model = "rework=ollama/qwen3.5:9b"
+tokens_in = 9159
+tokens_out = 261
+sources = [
+  "https://decrypt.co/384542/what-was-the-first-clue-sherlock-senators-grill-jensen-huang-over-china-chips",
+  "https://www.cookiebot.com/en/what-is-behind-powered-by-cookiebot",
+  "https://www.abc.net.au/news/2026-12-03/nvidia-jensen-huang-china-risk-testimony-house-china-affair/107454714",
+  "https://www.techspot.com/news/114792-jensen-huang-finally-admits-nvidia-chips-smuggled-china.html",
+  "https://finance.yahoo.com/markets/stocks/articles/jensen-huang-admits-computers-nvidia-170408250.html",
+]
