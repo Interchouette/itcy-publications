@@ -1,0 +1,15 @@
+kind = "post"
+post_id = "POST-20261207-000350"
+draft_id = "DRAFT-20261207-000350"
+subject = "AWS has relaunched Amplify as one service bundling web hosting, managed PostgreSQL, authentication, and a PostgREST-compatible Data API on flat monthly plans. Built for developers and coding agents, it adds per-branch databases, local backends, and rollback to any of the last 50 deployments, while practitioners question its pause-at-limit model and lock-in."
+created_at = "2026-12-07T17:18:05.261789399+01:00"
+model = "load=short-load/cite+web+x | draft=ollama/qwen3.5:9b"
+tokens_in = 15306
+tokens_out = 233
+sources = [
+  "https://www.infoq.com/news/2026/12/aws-amplify-relaunch-postgres",
+  "https://events.infoq.com",
+  "https://certification.qconferences.com/ai-engineering",
+  "https://spreadprivacy.com",
+  "https://x.com/ThomAsterJourno/status/2129971287242182889",
+]
