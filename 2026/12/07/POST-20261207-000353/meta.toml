@@ -1,0 +1,14 @@
+kind = "post"
+post_id = "POST-20261207-000353"
+draft_id = "DRAFT-20261207-000353"
+subject = "Tech Industry Policy At least 300 companies routed $108 million in Nvidia GPUs to Russia despite sanctions"
+created_at = "2026-12-07T18:54:01.644026058+01:00"
+model = "load=short-load/cite+web+x | draft=ollama/qwen3.5:9b"
+tokens_in = 16972
+tokens_out = 328
+sources = [
+  "https://www.tomshardware.com/tech-industry/policy/at-least-300-companies-routed-usd108-million-in-nvidia-gpus-to-russia-despite-sanctions-chips-later-found-in-ai-drones-and-cruise-missiles-jetson-chips-discovered-in-wreckage",
+  "https://flipboard.com/@TomsHardware",
+  "https://www.msn.com/en-us/news/other/over-300-companies-quietly-shipped-108-million-in-nvidia-hardware-to-russia-despite-sanctions/ar-AA2j2IGX",
+  "https://www.yahoo.com/news/politics/articles/least-300-companies-routed-108-160654044.html",
+]
