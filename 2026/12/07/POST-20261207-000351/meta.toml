@@ -1,0 +1,14 @@
+kind = "post"
+post_id = "POST-20261207-000351"
+draft_id = "DRAFT-20261207-000351"
+subject = "What is BN254, which crypto protocols rely on it and what would happen if it were broken? Here’s what you need to know."
+created_at = "2026-12-07T17:34:52.126407817+01:00"
+model = "load=short-load/cite+web+x | draft=ollama/qwen3.5:9b"
+tokens_in = 16968
+tokens_out = 305
+sources = [
+  "https://cointelegraph.com/news/bn254-explained-what-ethereums-warning-means-for-crypto",
+  "https://telegram.me/cointelegraph",
+  "https://www.tradingview.com/news/cointelegraph:a22532d27094b:0-bn254-explained-what-ethereum-s-warning-means-for-crypto",
+  "https://www.htx.com/news/bn254-explained-what-ethereums-warning-means-for-crypto-SzXSSV6U",
+]
