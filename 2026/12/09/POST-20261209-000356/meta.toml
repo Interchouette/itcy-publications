@@ -1,0 +1,15 @@
+kind = "post"
+post_id = "POST-20261209-000356"
+draft_id = "DRAFT-20261209-000356"
+subject = "AWS is now giving access to Amazon Athena from open source DuckDB on a laptop. Building on this could offer developers another onramp to AWS cloud services."
+created_at = "2026-12-09T16:36:31.493849568+01:00"
+model = "load=short-load/cite+web+x | draft=ollama/qwen3.5:9b"
+tokens_in = 16103
+tokens_out = 191
+sources = [
+  "https://www.infoworld.com/article/4257019/aws-should-want-developers-to-use-less-aws.html",
+  "https://us.resources.infoworld.com",
+  "https://www.msn.com/en-us/news/other/amazon-s-duckdb-bet-takes-shape-as-aws-rebuilds-athena-data-service-around-the-popular-database/ar-AA2iDGai",
+  "https://www.aboutamazon.com/news/aws/amazon-athena-duckdb-faster-analytics-queries",
+  "https://www.techtarget.com/news/aws-makes-duckdb-the-engine-for-athena-to-meet-ais-database-demands/876032",
+]
