@@ -1,0 +1,14 @@
+kind = "post"
+post_id = "POST-20261209-000357"
+draft_id = "DRAFT-20261209-000357"
+subject = "*Bitcoin Devs Bet on SHRINCS in Signature Upgrade Plan"
+created_at = "2026-12-09T17:00:05.998378518+01:00"
+model = "load=short-load/cite+web+x | draft=ollama/qwen3.5:9b"
+tokens_in = 16323
+tokens_out = 274
+sources = [
+  "https://github.com/Interchouette-ITC/kms-secp256k1-api",
+  "https://unchainedcrypto.com/bitcoin-devs-bet-on-shrincs-in-signature-upgrade-plan-drop-secp256k1",
+  "https://www.chaincatcher.com/en/article/2311070",
+  "https://cointelegraph.com/news/bitcoin-devs-pitch-high-level-design-for-upgrading-bitcoins-cryptography",
+]
