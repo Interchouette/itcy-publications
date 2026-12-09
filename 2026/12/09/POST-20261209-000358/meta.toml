@@ -1,0 +1,15 @@
+kind = "post"
+post_id = "POST-20261209-000358"
+draft_id = "DRAFT-20261209-000358"
+subject = "Amazon plans to use AI to rewrite most of its software Amazon is using AI tools to rewrite large volumes of Java code into Rust to reduce memory and CPU"
+created_at = "2026-12-09T18:04:14.476156646+01:00"
+model = "load=short-load/cite+web+x | draft=ollama/qwen3.5:9b"
+tokens_in = 16394
+tokens_out = 297
+sources = [
+  "https://www.digitaltoday.co.kr/en/view/137233/amazon-rewrites-java-software-in-rust-amid-memory-shortages",
+  "https://www.kucoin.com/news/flash/amazon-uses-ai-to-rewrite-java-code-in-rust-reducing-cpu-and-memory-usage-by-up-to-90",
+  "https://holisticautomation.ai/blogs/news/how-amazon-is-rewriting-the-rules-of-work-with-generative-ai",
+  "https://stratoflow.com/ai-application-modernization",
+  "https://developers.slashdot.org/story/24/08/25/0049230/amazon-ceo-ai-assisted-code-transformation-saved-us-4500-years-of-developer-work",
+]
