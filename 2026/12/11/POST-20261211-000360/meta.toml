@@ -1,0 +1,14 @@
+kind = "post"
+post_id = "POST-20261211-000360"
+draft_id = "DRAFT-20261211-000360"
+subject = "Polymarket said the old CLOB couldn’t be saved"
+created_at = "2026-12-11T12:13:03.567451129+01:00"
+model = "load=short-load/cite+web+x | draft=ollama/qwen3.5:9b"
+tokens_in = 15493
+tokens_out = 204
+sources = [
+  "https://polyradar.top/blog/polymarket-trading-paused-nex-launch",
+  "https://t.me/PolyRadarXbot",
+  "https://www.chaincatcher.com/en/article/2292753",
+  "https://docs.polymarket.com/migrate/clob-sdk-to-unified-sdk",
+]
