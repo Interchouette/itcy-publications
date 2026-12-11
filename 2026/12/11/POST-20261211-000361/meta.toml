@@ -1,0 +1,12 @@
+kind = "post"
+post_id = "POST-20261211-000361"
+draft_id = "DRAFT-20261211-000361"
+subject = "Google Brain co-founder Andrew Ng at Stanford “AI safety has been used as a weapon against open weight models in a way that actually has very little to do with actual safety.”  despite *Google conspicuously absent from debate against closed-weight models developed by the frontier labs which include Google and Anthropic"
+created_at = "2026-12-11T12:47:47.228601950+01:00"
+model = "load=short-load/cite+web+x | draft=ollama/qwen3.5:9b"
+tokens_in = 13852
+tokens_out = 288
+sources = [
+  "https://www.politico.com/news/2026/12/10/nvidia-microsoft-tech-execs-against-new-ai-rules-01203888",
+  "https://x.com/IndependentEco/status/2131355120147304616",
+]
