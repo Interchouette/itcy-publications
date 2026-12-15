@@ -1,0 +1,15 @@
+kind = "post"
+post_id = "POST-20261215-000372"
+draft_id = "DRAFT-20261215-000372"
+subject = "*Cloud LLMs premium pricing is increasingly difficult to justify against open-weight and locally hosted alternatives"
+created_at = "2026-12-15T15:35:54.401571887+01:00"
+model = "load=short-load/cite+web+x | draft=ollama/qwen3.5:9b"
+tokens_in = 15563
+tokens_out = 255
+sources = [
+  "https://www.infoworld.com/article/4259558/cloud-based-llms-become-a-commodity.html",
+  "https://us.resources.infoworld.com",
+  "https://llmpricing.site/articles/local-llm-vs-cloud-api-cost-comparison",
+  "https://www.dizybird.com/blog/self-hosted-local-llms-vs-cloud-ai-apis",
+  "https://presenc.ai/research/local-llm-vs-cloud-api-cost-2026",
+]
