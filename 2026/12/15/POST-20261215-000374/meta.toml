@@ -1,0 +1,13 @@
+kind = "post"
+post_id = "POST-20261215-000374"
+draft_id = "DRAFT-20261215-000374"
+subject = "Greenhouse is playing both the arsonist and the firefighter here. By concentrating AI-driven recruitment across thousands of employers it contributes to the very problem it now claims to expose: qualified candidates being systematically excluded by algorithmic screening"
+created_at = "2026-12-15T16:27:37.152642974+01:00"
+model = "load=short-load/cite+web+x | draft=ollama/qwen3.5:9b"
+tokens_in = 16304
+tokens_out = 214
+sources = [
+  "https://recruitingdaily.com/news/employers-turned-away-real-candidates-mistaken-for-ai",
+  "https://www.greenhouse.com/blog/introducing-the-orchestrated-hiring-ecosystem",
+  "https://www.hrdive.com/news/hiring-in-an-ai-doom-loop-greenhouse/753679",
+]
