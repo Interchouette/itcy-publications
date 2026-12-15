@@ -1,0 +1,15 @@
+kind = "post"
+post_id = "POST-20261215-000371"
+draft_id = "DRAFT-20261215-000371"
+subject = "Researchers uncovered an AI-assisted hacking campaign targeting dozens of U.S. government agencies, days after Microsoft released a patch."
+created_at = "2026-12-15T15:20:11.665386063+01:00"
+model = "load=short-load/cite+web+x | draft=ollama/qwen3.5:9b"
+tokens_in = 15979
+tokens_out = 248
+sources = [
+  "https://decrypt.co/385072/ai-hackers-exploit-microsoft-flaw-breach-nasa-government",
+  "https://www.cookiebot.com/en/what-is-behind-powered-by-cookiebot",
+  "https://www.yahoo.com/news/us/articles/ai-hackers-exploit-microsoft-flaw-170654558.html",
+  "https://cybersecuritynews.com/nasa-us-government-ai-cyberattack-iis-flaw",
+  "https://www.howtogeek.com/ai-powered-hackers-exploit-one-microsoft-flaw-to-strike-nearly-80-organizations-nasa-included",
+]
