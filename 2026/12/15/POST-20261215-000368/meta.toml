@@ -1,0 +1,13 @@
+kind = "post"
+post_id = "POST-20261215-000368"
+draft_id = "DRAFT-20261215-000368"
+subject = "Experienced tech job seekers in Israel surged by 181% in three years AI-powered hiring risks overlooking the very talent employers need most"
+created_at = "2026-12-15T14:20:49.563868354+01:00"
+model = "load=short-load/cite+web+x | draft=ollama/qwen3.5:9b"
+tokens_in = 16162
+tokens_out = 219
+sources = [
+  "https://www.ynetnews.com/opinions-analysis/article/syzunawemg",
+  "https://pagead2.googlesyndication.com/pcs/click",
+  "https://t.me/ynetnewslatest",
+]
