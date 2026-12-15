@@ -1,0 +1,14 @@
+kind = "post"
+post_id = "POST-20261215-000366"
+draft_id = "DRAFT-20261215-000366"
+subject = "Lawmakers said they left Huang's closed-door hearing more concerned, as Nvidia pledged to keep ownership of AI systems it supplies overseas."
+created_at = "2026-12-15T13:45:24.951043490+01:00"
+model = "load=short-load/cite+web+x | draft=ollama/qwen3.5:9b"
+tokens_in = 16570
+tokens_out = 326
+sources = [
+  "https://decrypt.co/385006/i-dont-think-he-should-be-ceo-lawmakers-rebuke-jensen-huang-after-classified-hearing",
+  "https://www.cookiebot.com/en/what-is-behind-powered-by-cookiebot",
+  "https://www.gpb.org/news/2026/12/01/nvidia-ceo-jensen-huangs-week-on-capitol-hill-kicks-off-closed-door-hearing",
+  "https://www.yahoo.com/news/videos/lawmakers-seek-clearer-answers-nvidia-154300521.html",
+]
