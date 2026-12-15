@@ -1,0 +1,12 @@
+kind = "post"
+post_id = "POST-20261215-000369"
+draft_id = "DRAFT-20261215-000369"
+subject = "AI-powered hiring risks UE AI Recruitment Under Scrutiny"
+created_at = "2026-12-15T14:30:19.895302995+01:00"
+model = "load=short-load/cite+web+x | draft=ollama/qwen3.5:9b"
+tokens_in = 16461
+tokens_out = 294
+sources = [
+  "https://www.legal500.com/intelligence/belgium/employment-and-hr/automated-decision-making-in-recruitment-under-scrutiny",
+  "https://link.springer.com/article/10.1007/s44282-025-00246-w",
+]
