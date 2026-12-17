@@ -1,0 +1,15 @@
+kind = "post"
+post_id = "POST-20261217-000376"
+draft_id = "DRAFT-20261217-000376"
+subject = "Mistral ships Vibe Desktop for x86-64 Linux as .deb and AppImage"
+created_at = "2026-12-17T15:46:19.310818450+01:00"
+model = "rework=ollama/qwen3.5:9b"
+tokens_in = 8491
+tokens_out = 307
+sources = [
+  "https://newruntime.com/posts/mistral-ships-vibe-desktop-for-x86-64-linux-311868",
+  "https://www.aicentralresources.com/news/mistral-releases-vibe-desktop-operating-system-agent",
+  "https://docs.mistral.ai/vibe/code/desktop/linux",
+  "https://lecomputeur.github.io/vibez/linux.html",
+  "https://agihunt.info/en/p/1a21d959c79aa49503ffd3e07c6",
+]
