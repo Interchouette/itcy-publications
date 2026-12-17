@@ -8,12 +8,12 @@ However, the landscape is never monolithic. For those wary of browser-based rend
 
 For teams adopting AI coding agents, this removes the friction of toggling between browser tabs and local environments, effectively collapsing the latency gap regardless of your rendering engine choice. Less about abstract vision and more about tangible workflow integration: if your agent was previously running in a sandboxed browser window, the new desktop client offers a richer, native interface.
 
-https://newruntime.com/posts/mistral-ships-vibe-desktop-for-x86-64-linux-311868
+https://www.aicentralresources.com/news/mistral-releases-vibe-desktop-operating-system-agent
 
 Link: 1
 0 = no link. /change_url DRAFT-20261217-000376 <0|1|2|3|4|5|url>
-1. https://newruntime.com/posts/mistral-ships-vibe-desktop-for-x86-64-linux-311868
-2. https://www.aicentralresources.com/news/mistral-releases-vibe-desktop-operating-system-agent
+1. https://www.aicentralresources.com/news/mistral-releases-vibe-desktop-operating-system-agent
+2. https://newruntime.com/posts/mistral-ships-vibe-desktop-for-x86-64-linux-311868
 3. https://docs.mistral.ai/vibe/code/desktop/linux
 4. https://lecomputeur.github.io/vibez/linux.html
 5. https://agihunt.info/en/p/1a21d959c79aa49503ffd3e07c6
