@@ -1,0 +1,15 @@
+kind = "post"
+post_id = "POST-20261218-000383"
+draft_id = "DRAFT-20261218-000383"
+subject = "This article examines privacy risks in MCP servers that return more personal data than a task requires. It presents a six-stage runbook covering classification, purpose-scoped tools, response schemas and limits, model-boundary controls, audit logging, and canary tests in CI. A synthetic customer-support example and reference implementation demonstrate how these measures reduce data exposure."
+created_at = "2026-12-18T14:05:29.330474124+01:00"
+model = "load=short-load/cite+web+x | draft=ollama/qwen3.5:9b"
+tokens_in = 15199
+tokens_out = 251
+sources = [
+  "https://www.infoq.com/articles/privacy-aware-mcp-servers-runbook",
+  "https://events.infoq.com",
+  "https://certification.qconferences.com/leadership",
+  "https://spreadprivacy.com",
+  "https://x.com/Larpcheckbot/status/2133911344143274366",
+]
