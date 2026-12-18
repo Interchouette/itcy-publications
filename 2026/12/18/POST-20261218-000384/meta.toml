@@ -1,0 +1,15 @@
+kind = "post"
+post_id = "POST-20261218-000384"
+draft_id = "DRAFT-20261218-000384"
+subject = "GitLab on Monday reversed its decision to invisibly communicate with AI agents after users complained that the hidden messages mimicked a prompt injection attack."
+created_at = "2026-12-18T14:29:28.795656863+01:00"
+model = "load=short-load/cite+web+x | draft=ollama/qwen3.5:9b"
+tokens_in = 16522
+tokens_out = 304
+sources = [
+  "https://www.infoworld.com/article/4260669/gitlab-backs-off-from-hidden-messages-to-ai-agents-after-online-pushback.html",
+  "https://us.resources.infoworld.com",
+  "https://www.csoonline.com/article/4260722/gitlab-backs-off-from-hidden-messages-to-ai-agents-after-online-pushback-2.html",
+  "https://www.newsbreak.com/news/5070450654877-gitlab-backs-off-from-hidden-messages-to-ai-agents-after-online-pushback",
+  "https://www.renascence.io/news/243005/gitlab-drops-hidden-instructions-aimed-at-ai-agents",
+]
