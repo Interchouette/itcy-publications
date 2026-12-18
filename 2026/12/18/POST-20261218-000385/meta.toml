@@ -1,0 +1,12 @@
+kind = "post"
+post_id = "POST-20261218-000385"
+draft_id = "DRAFT-20261218-000385"
+subject = "the `anthropic` crate on https://crates.io/ was a community SDK by Abdelhamid Bakhta until today. 0.1.0 is Anthropic's own: Apache-2.0 instead of MIT, with a different API, and 0.0.9 is marked deprecated, the name transferred."
+created_at = "2026-12-18T14:37:47.773500345+01:00"
+model = "load=short-load/cite+web+x | draft=ollama/qwen3.5:9b"
+tokens_in = 16390
+tokens_out = 322
+sources = [
+  "https://x.com/jayzhoupro/status/2133413662752948541",
+  "https://openspace.so/news/2026-12-17/the-anthropic-crate-is-now-anthropic-s-own-rust-sdk-new-api-new-licens",
+]
