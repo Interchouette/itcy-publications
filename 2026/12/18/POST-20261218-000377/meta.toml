@@ -1,0 +1,15 @@
+kind = "post"
+post_id = "POST-20261218-000377"
+draft_id = "DRAFT-20261218-000377"
+subject = "The supply chain attack exposed cloud API tokens, Kubernetes secrets, secret-management and backup credentials through public GitHub Actions logs."
+created_at = "2026-12-18T09:49:34.811677635+01:00"
+model = "load=short-load/cite+web+x | draft=ollama/qwen3.5:9b"
+tokens_in = 16363
+tokens_out = 235
+sources = [
+  "https://www.infoworld.com/article/4261770/bex-attackers-abuse-github-actions-logs-to-steal-cloud-secrets-2.html",
+  "https://us.resources.infoworld.com",
+  "https://www.csoonline.com/article/4261730/bex-attackers-abuse-github-actions-logs-to-steal-cloud-secrets.html",
+  "https://socket.dev/blog/bex-compromise",
+  "https://www.bastionzero.com/blog/bex-supply-chain-attack-github-actions-logs-secrets",
+]
