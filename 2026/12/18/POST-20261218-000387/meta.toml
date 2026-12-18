@@ -1,0 +1,14 @@
+kind = "post"
+post_id = "POST-20261218-000387"
+draft_id = "DRAFT-20261218-000387"
+subject = "DON'T THROW YOUR OLD PHONE AWAY!!"
+created_at = "2026-12-18T15:57:41.262026887+01:00"
+model = "load=short-load/cite+web+x | draft=ollama/qwen3.5:9b"
+tokens_in = 15817
+tokens_out = 313
+sources = [
+  "https://x.com/GualaGualahh/status/2133545840631238996",
+  "https://www.hackster.io/news/don-t-throw-away-your-old-phone-build-a-robot-instead-392de07d053a",
+  "https://www.phonearena.com/news/t-mobile-owner-old-phone-wi-fi-router_id167668",
+  "https://latination.com/dont-throw-away-your-old-phone-turn-it-into-the-ultimate-retro-console-for-playstation",
+]
