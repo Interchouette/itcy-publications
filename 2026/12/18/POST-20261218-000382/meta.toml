@@ -1,0 +1,15 @@
+kind = "post"
+post_id = "POST-20261218-000382"
+draft_id = "DRAFT-20261218-000382"
+subject = "European financial regulation and fintech discusse the 19 critical technology providers and the changes to the DORA supervisory framework for 2027"
+created_at = "2026-12-18T13:21:08.456174701+01:00"
+model = "load=short-load/cite+web+x | draft=ollama/qwen3.5:9b"
+tokens_in = 16507
+tokens_out = 314
+sources = [
+  "https://www.eba.europa.eu/publications-and-media/press-releases/eba-eiopa-and-esma-designate-19-ict-third-party-providers-critical-based-their-2026-dora-designation",
+  "https://tradersunion.com/news/regulators/show/4726867-eu-critical-finance-technology-providers",
+  "https://www.pinsentmasons.com/out-law/news/tech-designated-dora-regulation",
+  "https://www.fintechweekly.com/magazine/articles/dora-ai-providers-critical-ict-third-party-oversight-2026",
+  "https://www.securities.io/eu-regulators-designate-19-critical-technology-suppliers-under-dora",
+]
