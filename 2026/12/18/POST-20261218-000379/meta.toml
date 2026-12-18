@@ -1,0 +1,15 @@
+kind = "post"
+post_id = "POST-20261218-000379"
+draft_id = "DRAFT-20261218-000379"
+subject = "AWS has made AWS Assurance generally available, an AI-powered service that continuously collects audit evidence and maps it to more than 15 frameworks, including SOC 2 and FedRAMP. It scans Bedrock AgentCore agents, exposes an MCP server, and bills per Assurance Processing Unit, arriving months after Audit Manager entered maintenance mode."
+created_at = "2026-12-18T10:16:13.345728054+01:00"
+model = "load=short-load/cite+web+x | draft=ollama/qwen3.5:9b"
+tokens_in = 15158
+tokens_out = 204
+sources = [
+  "https://www.infoq.com/news/2026/12/aws-assurance-ga",
+  "https://events.infoq.com",
+  "https://certification.qconferences.com/leadership",
+  "https://spreadprivacy.com",
+  "https://x.com/Devanayagam/status/2133853872167039429",
+]
