@@ -1,0 +1,15 @@
+kind = "post"
+post_id = "POST-20261218-000390"
+draft_id = "DRAFT-20261218-000390"
+subject = "Rust Stealer Wraps Wallet Theft in an LLM Tool-Calling Loop Rust based infostealer uses an AI agent framework to package and exfiltrate cryptocurrency wallet and browser extension data through Telegram"
+created_at = "2026-12-18T16:44:00.080752700+01:00"
+model = "load=short-load/cite+web+x | draft=ollama/qwen3.5:9b"
+tokens_in = 16213
+tokens_out = 264
+sources = [
+  "https://gurucul.com/blog/rust-stealer-uses-an-ai-agent-to-trigger-theft",
+  "https://www.gendigital.com/blog/insights/research/warden-stealer-rust-infostealer-analysis",
+  "https://community.gurucul.com/articles/ThreatResearch/Rust-LLM-Agent-Stealer-with-Telegram-9-12-2026",
+  "https://www.netskope.com/blog/openclaw-hologram-fake-installer-ships-rust-infostealer",
+  "https://nhimg.org/wardenstealer-campaign-2026-stolen-chatgpt-claude-tokens",
+]
