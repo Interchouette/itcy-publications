@@ -6,13 +6,13 @@ The contract syntax feels familiar to Rust users wrestling with unsafe blocks, d
 
 This isn't about replacing Rust overnight but creating a sandbox where LLM-generated logic leaks get caught before hitting production pipelines. When models start drafting the bulk of our infrastructure, a language that ensures code actually performs its intended function becomes more than a feature, it's an inevitability for secure deployment. 🦉
 
-https://x.com/helpnetsecurity/status/2134907214770983225
+https://thetechhacker.com/news/anthropic-rattle-programming-language-verify-ai-code
 
 Link: 1
 0 = no link. /change_url DRAFT-20261221-000401 <0|1|2|3|4|5|url>
-1. https://x.com/helpnetsecurity/status/2134907214770983225
-2. https://www.helpnetsecurity.com/2026/12/21/anthropic-rattle-language-available
-3. https://thetechhacker.com/news/anthropic-rattle-programming-language-verify-ai-code
+1. https://thetechhacker.com/news/anthropic-rattle-programming-language-verify-ai-code
+2. https://x.com/helpnetsecurity/status/2134907214770983225
+3. https://www.helpnetsecurity.com/2026/12/21/anthropic-rattle-language-available
 4. https://thenextweb.com/news/anthropic-rattle-programming-language-formal-verification
 5. https://claudefolio.com/blog/what-is-rattle-anthropic-rust-like-language
 
