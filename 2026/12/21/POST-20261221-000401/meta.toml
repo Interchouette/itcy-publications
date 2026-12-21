@@ -1,0 +1,15 @@
+kind = "post"
+post_id = "POST-20261221-000401"
+draft_id = "DRAFT-20261221-000401"
+subject = "Anthropic releases Rattle, a Rust-like language, for when AI writes most code - https://www.helpnetsecurity.com/2026/12/21/anthropic-rattle-language-available/ - @AnthropicAI #Anthropic #FormalVerification #RustLang #Cybersecurity #AI"
+created_at = "2026-12-21T22:06:05.708425277+01:00"
+model = "rework=ollama/qwen3.5:9b"
+tokens_in = 9199
+tokens_out = 247
+sources = [
+  "https://x.com/helpnetsecurity/status/2134907214770983225",
+  "https://www.helpnetsecurity.com/2026/12/21/anthropic-rattle-language-available",
+  "https://thetechhacker.com/news/anthropic-rattle-programming-language-verify-ai-code",
+  "https://thenextweb.com/news/anthropic-rattle-programming-language-formal-verification",
+  "https://claudefolio.com/blog/what-is-rattle-anthropic-rust-like-language",
+]
