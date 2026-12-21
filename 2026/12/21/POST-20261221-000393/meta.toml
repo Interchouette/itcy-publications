@@ -1,0 +1,14 @@
+kind = "post"
+post_id = "POST-20261221-000393"
+draft_id = "DRAFT-20261221-000393"
+subject = "Aave could contribute up to 39,639 ETH from its treasury to clear bad debt on Ethereum eight months after the Kelp bridge exploit."
+created_at = "2026-12-21T19:51:44.463403199+01:00"
+model = "load=short-load/cite+web+x | draft=ollama/qwen3.5:9b"
+tokens_in = 17269
+tokens_out = 227
+sources = [
+  "https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt",
+  "https://telegram.me/cointelegraph",
+  "https://www.gate.com/news/detail/aave-proposes-53-million-treasury-contribution-to-clear-ethereum-bad-debt-26362659",
+  "https://www.htx.com/news/aave-weighs-53m-treasury-contribution-to-clear-kelp-debt-on-5T3UCwMz",
+]
