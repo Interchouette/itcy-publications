@@ -1,0 +1,14 @@
+kind = "post"
+post_id = "POST-20261221-000402"
+draft_id = "DRAFT-20261221-000402"
+subject = "v0.4.2 Rust code intelligence  *interesting open-source alternative to* rust-analyzer Unlike rust-analyzer which maintains its own semantic analysis in memory ridx extracts information directly from rustc during cargo check and stores it in a persistent"
+created_at = "2026-12-21T23:03:53.191429031+01:00"
+model = "load=short-load/cite+web+x | draft=ollama/qwen3.5:9b"
+tokens_in = 15804
+tokens_out = 294
+sources = [
+  "https://rust-intelligence.com",
+  "https://github.com/alex09x/rust-intelligence",
+  "https://www.in-com.com/blog/the-rust-developers-toolbox-best-static-code-analysis-tools",
+  "https://alteroid.com/rust-language-server-rust-intelligence",
+]
