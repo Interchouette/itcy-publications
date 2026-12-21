@@ -1,0 +1,15 @@
+kind = "post"
+post_id = "POST-20261221-000400"
+draft_id = "DRAFT-20261221-000400"
+subject = "Copilot Fusion combines multi-model orchestration, turn-based adaptive reasoning effort, intelligent routing, and prompt-cache optimization to provide higher coding-agent performance at substantially lower cost, says GitHub."
+created_at = "2026-12-21T21:44:46.595194025+01:00"
+model = "load=short-load/cite+web+x | draft=ollama/qwen3.5:9b"
+tokens_in = 15245
+tokens_out = 203
+sources = [
+  "https://www.infoq.com/news/2026/12/copilot-fusion-orchestration",
+  "https://events.infoq.com",
+  "https://certification.qconferences.com/ai-engineering",
+  "https://oo.news/news/ce7f88809d71",
+  "https://www.mech.app/articles/copilot-fusion-s-model-router-per-turn-llm-selection-inside-a-coding-agent-pipeline",
+]
