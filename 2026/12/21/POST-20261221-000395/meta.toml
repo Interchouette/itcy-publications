@@ -1,0 +1,15 @@
+kind = "post"
+post_id = "POST-20261221-000395"
+draft_id = "DRAFT-20261221-000395"
+subject = "During a migration from WebSphere on Java 8 to Tomcat on OpenShift, sustained load testing revealed garbage collection pauses of about 500 ms and erratic p99 response times. The authors trace the problem to CompletableFuture fan-out without a dedicated executor, MDC context left on pooled threads, and a non-thread-safe HashSet, then walk through the three targeted fixes."
+created_at = "2026-12-21T20:08:10.855027253+01:00"
+model = "rework=ollama/qwen3.5:9b"
+tokens_in = 7880
+tokens_out = 270
+sources = [
+  "https://www.infoq.com/articles/large-json-payloads-async-fan-out-gc-spikes",
+  "https://events.infoq.com",
+  "https://certification.qconferences.com/leadership",
+  "https://spreadprivacy.com",
+  "https://x.com/kdhana2004/status/2134938271344132182",
+]
