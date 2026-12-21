@@ -1,0 +1,15 @@
+kind = "post"
+post_id = "POST-20261221-000394"
+draft_id = "DRAFT-20261221-000394"
+subject = "Building applications for both humans and agents requires treating the user interface as part of the system’s control architecture, not simply as a presentation layer."
+created_at = "2026-12-21T19:59:22.925053263+01:00"
+model = "load=short-load/cite+web+x | draft=ollama/qwen3.5:9b"
+tokens_in = 15937
+tokens_out = 299
+sources = [
+  "https://www.infoworld.com/article/4261979/designing-enterprise-applications-for-human-ai-collaboration.html",
+  "https://us.resources.infoworld.com",
+  "https://www.microsoft.com/en-us/power-platform/blog/2026/03/12/from-apps-to-agents-rearchitecting-enterprise-work-around-intent",
+  "https://www.builder.io/blog/agent-native-architecture",
+  "https://www.gokhanmeric.com/blog/designing-for-ai-agents-ux-principles-autonomous-systems",
+]
