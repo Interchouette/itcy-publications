@@ -1,0 +1,13 @@
+kind = "post"
+post_id = "POST-20261223-000403"
+draft_id = "DRAFT-20261223-000403"
+subject = "WinRust open-source Windows shell replacement written in native Rust"
+created_at = "2026-12-23T15:42:30.589271022+01:00"
+model = "load=ollama/qwen3.5:9b | draft=ollama/qwen3.5:9b"
+tokens_in = 16369
+tokens_out = 498
+sources = [
+  "https://spreadprivacy.com/",
+  "https://spreadprivacy.com",
+  "https://github.com/HuhDept/WinRust",
+]
