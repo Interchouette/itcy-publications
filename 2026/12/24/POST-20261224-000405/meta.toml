@@ -1,0 +1,14 @@
+kind = "post"
+post_id = "POST-20261224-000405"
+draft_id = "DRAFT-20261224-000405"
+subject = "Darkline the free open-source Rust PDF reader and editor from Anomaly"
+created_at = "2026-12-24T18:27:03.085839044+01:00"
+model = "load=short-load/cite+web+x | draft=ollama/qwen3.5:9b"
+tokens_in = 16233
+tokens_out = 301
+sources = [
+  "https://fosspost.org/darkline-is-a-free-open-source-rust-pdf-reader-and-editor-with-ocr-forms-and-signatures",
+  "https://spreadprivacy.com",
+  "https://x.com/fngly343149/status/2135606823365509140",
+  "https://fosspost.org/news/darkline-is-a-free-open-source-rust-pdf-reader-and-editor-with-ocr-forms-and-signatures",
+]
