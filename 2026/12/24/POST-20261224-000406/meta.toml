@@ -1,0 +1,14 @@
+kind = "post"
+post_id = "POST-20261224-000406"
+draft_id = "DRAFT-20261224-000406"
+subject = "Laravel Rust 0.5 update with AI SDK and localization"
+created_at = "2026-12-24T19:01:36.863676678+01:00"
+model = "load=short-load/cite+web+x | draft=ollama/qwen3.5:9b"
+tokens_in = 16078
+tokens_out = 262
+sources = [
+  "https://laravel-news.com/laravel-rust-go-0-5-0",
+  "https://acquaintsoft.com/hire-laravel-developers",
+  "https://spreadprivacy.com",
+  "https://x.com/PovilasKorop/status/2136160213598195906",
+]
