@@ -1,0 +1,14 @@
+kind = "post"
+post_id = "POST-20261225-000413"
+draft_id = "DRAFT-20261225-000413"
+subject = "Rust 1.101.0 released with per-function optimization controls"
+created_at = "2026-12-25T17:50:55.556108365+01:00"
+model = "load=short-load/cite+web+x | draft=ollama/qwen3.5:9b"
+tokens_in = 15845
+tokens_out = 239
+sources = [
+  "https://www.phoronix.com/news/Rust-1.101",
+  "https://www.michaellarabel.com",
+  "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0",
+  "https://Rust-Lang.org",
+]
