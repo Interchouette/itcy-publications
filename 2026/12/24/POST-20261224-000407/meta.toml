@@ -1,0 +1,14 @@
+kind = "post"
+post_id = "POST-20261224-000407"
+draft_id = "DRAFT-20261224-000407"
+subject = "SUOMIRAT Rust backdoor spread via ClickFix attacks"
+created_at = "2026-12-24T19:17:57.627077559+01:00"
+model = "load=short-load/cite+web+x | draft=ollama/qwen3.5:9b"
+tokens_in = 16842
+tokens_out = 212
+sources = [
+  "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+  "https://awards.thehackernews.com",
+  "https://thehackernews.uk/zero-trust-world-d",
+  "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgP4onPvPKbVn75Lyv9xAyoRqoyUyKE6xdLH4Lx0iK6JUzKbQPzZ78oueCtxMJ2yvlyy842D908kIuE0rPmD2SLaE4DLKkDtTWvNLGVSG9Z_zhkX5teQq100RGlgnRjejw8CHCTu77ja7PLtURU3ITWdV8_GxLNxsngiyY4NwxPOkm8F5IaO4c0Ijms2-9e/s1700-nu-rw-lo-l85-e365/click.jpg",
+]
