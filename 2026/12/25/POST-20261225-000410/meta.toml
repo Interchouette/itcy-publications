@@ -1,0 +1,14 @@
+kind = "post"
+post_id = "POST-20261225-000410"
+draft_id = "DRAFT-20261225-000410"
+subject = "Google VROOOM open-source Vulkan 1.4 CPU driver written in Rust"
+created_at = "2026-12-25T17:13:45.866004681+01:00"
+model = "rework=ollama/qwen3.5:9b"
+tokens_in = 8107
+tokens_out = 192
+sources = [
+  "https://www.phoronix.com/news/Google-VROOOM-Vulkan",
+  "https://www.michaellarabel.com",
+  "https://github.com/google/vrooom/blob/main/docs/DESIGN.md",
+  "https://fosswire.org/news/google-open-sources-vrooom-a-rust-cpu-based-vulkan-14-driver",
+]
