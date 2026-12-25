@@ -1,0 +1,15 @@
+kind = "post"
+post_id = "POST-20261225-000414"
+draft_id = "DRAFT-20261225-000414"
+subject = "VectorWare ordinary Rust beats hand-tuned CUDA Smith-Waterman by 18 percent on GPUs"
+created_at = "2026-12-25T17:58:58.541143958+01:00"
+model = "load=short-load/cite+web+x | draft=ollama/qwen3.5:9b"
+tokens_in = 16284
+tokens_out = 281
+sources = [
+  "https://news.lavx.hu/article/vectorware-beats-hand-tuned-cuda-smith-waterman-by-18-with-ordinary-rust",
+  "https://vectorware.com/blog/beating-cuda-with-ordinary-rust",
+  "https://faro.nidello.ca/en/news/2026/12/ordinary-rust-beats-hand-tuned-cuda-by-up-to-18-on-nvidia-11450",
+  "https://letsdatascience.com/news/vectorware-claims-safe-rust-beats-optimized-cuda-library-by-0143ea66",
+  "https://ogamei.com/vectorware-rust-beats-cuda",
+]
