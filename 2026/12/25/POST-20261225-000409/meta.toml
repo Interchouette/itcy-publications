@@ -1,0 +1,15 @@
+kind = "post"
+post_id = "POST-20261225-000409"
+draft_id = "DRAFT-20261225-000409"
+subject = "Inside Rust Program Management Fall 2026 update"
+created_at = "2026-12-25T03:18:11.758804509+01:00"
+model = "load=short-load/cite+web+x | draft=ollama/qwen3.5:9b"
+tokens_in = 16612
+tokens_out = 346
+sources = [
+  "https://blog.rust-lang.org/inside-rust/2026/12/21/program-management-2026-fall",
+  "https://www.rust-lang.org",
+  "https://github.com/rust-lang/goals/issues/653",
+  "https://apps.microsoft.com/detail/9n74nhxch1n6",
+  "https://x.com/laogagi/status/2136285189072728197",
+]
