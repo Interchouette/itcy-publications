@@ -1,0 +1,14 @@
+kind = "post"
+post_id = "POST-20261225-000412"
+draft_id = "DRAFT-20261225-000412"
+subject = "Arbitrum returns 20.5 million dollars of frozen funds to Binance without the hacker key"
+created_at = "2026-12-25T17:40:26.655494213+01:00"
+model = "load=short-load/cite+web+x | draft=ollama/qwen3.5:9b"
+tokens_in = 16279
+tokens_out = 298
+sources = [
+  "https://cryptoast.fr/hack-de-binance-arbitrum-a-repris-205-millions-de-sans-la-cle-du-hacker-et-ce-pouvoir-pose-question",
+  "https://quetes.cryptoast.fr/dashboard.php",
+  "https://go.cryptostratege.com/bouton",
+  "https://coinalertnews.com/news/2026/12/22/arbitrum-returns-frozen-funds-binance",
+]
