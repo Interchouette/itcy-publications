@@ -1,0 +1,14 @@
+kind = "post"
+post_id = "POST-20261228-000422"
+draft_id = "DRAFT-20261228-000422"
+subject = "Introducing clr-profiler-sdk, crates for writing .NET CLR profilers in Rust."
+created_at = "2026-12-28T13:50:26.578636381+01:00"
+model = "load=short-load/cite+web+x | draft=ollama/qwen3.5:9b"
+tokens_in = 13368
+tokens_out = 188
+sources = [
+  "https://x.com/forloop/status/2137470283334451468",
+  "https://forloop.co.uk",
+  "https://forloop.co.uk/blog/writing-dotnet-clr-profilers-in-rust",
+  "https://x.com/cyberX___/status/2137515603657158968",
+]
