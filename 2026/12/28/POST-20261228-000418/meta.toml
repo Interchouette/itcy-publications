@@ -1,0 +1,15 @@
+kind = "post"
+post_id = "POST-20261228-000418"
+draft_id = "DRAFT-20261228-000418"
+subject = "PyMilvus 3.0.6 supply-chain attack targeting cloud and AI developer credentials"
+created_at = "2026-12-28T12:54:37.835549361+01:00"
+model = "load=short-load/cite+web+x | draft=ollama/qwen3.5:9b"
+tokens_in = 16815
+tokens_out = 419
+sources = [
+  "https://www.infoworld.com/article/4264871/pymilvus-release-hijacked-to-target-cloud-and-ai-developer-credentials-2.html",
+  "https://us.resources.infoworld.com",
+  "https://labs.cloudsecurityalliance.org/research/csa-research-note-pymilvus-release-pipeline-compromise-20261",
+  "https://snyk.io/blog/pymilvus-pypi-compromise-credential-stealer",
+  "https://www.stepsecurity.io/blog/pymilvus-compromised-pypi-3-0-6-credential-stealer",
+]
