@@ -1,0 +1,14 @@
+kind = "post"
+post_id = "POST-20261228-000417"
+draft_id = "DRAFT-20261228-000417"
+subject = "Telegram open-sources TinyASR offline speech recognition in Rust and WebAssembly"
+created_at = "2026-12-28T12:48:42.307595084+01:00"
+model = "load=short-load/cite+web+x | draft=ollama/qwen3.5:9b"
+tokens_in = 16262
+tokens_out = 294
+sources = [
+  "https://analyticsindiamag.com/ai-news/telegram-just-open-sourced-a-family-of-tiny-speech-models",
+  "https://aim.media",
+  "https://hermes-ai.net/news/tinyasr-squeezes-75-language-speech-recognition-into-a-30-mib-on-device-model",
+  "https://www.helloaihub.tech/news/telegram-tinyasr-on-device-speech-recognition-75-languages",
+]
