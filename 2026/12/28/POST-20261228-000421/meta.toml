@@ -1,0 +1,15 @@
+kind = "post"
+post_id = "POST-20261228-000421"
+draft_id = "DRAFT-20261228-000421"
+subject = "Inferrax open-source zero-Python Rust and Metal 4.1 LLM inference engine for Apple Silicon"
+created_at = "2026-12-28T13:09:07.005034653+01:00"
+model = "load=short-load/cite+web+x | draft=ollama/qwen3.5:9b"
+tokens_in = 17146
+tokens_out = 363
+sources = [
+  "https://dev.to/erfan_zarechavoshi/building-a-rust-metal-41-llm-engine-that-runs-a-95b-a7b-moe-in-23-gib-ram-on-apple-silicon-185k",
+  "https://www.algolia.com/developers",
+  "https://pirouter.ai/blog/inferrax-rust-metal-95b-moe-apple-silicon",
+  "https://www.sparkthai.com/en/news/2026-12-24-inferrax-rust-engine-runs-95b-moe-models-on-apple-silicon-in-23-gib-ra-e45d0d",
+  "https://fp8.co/articles/Inferrax-vs-MLX-vs-llama-cpp-MoE-Expert-Caching-Apple-Silicon",
+]
