@@ -1,0 +1,13 @@
+kind = "post"
+post_id = "POST-20261228-000416"
+draft_id = "DRAFT-20261228-000416"
+subject = "Google Cloud shuts down Blockchain Node Engine and Blockchain RPC"
+created_at = "2026-12-28T12:41:02.228885807+01:00"
+model = "load=short-load/cite+web+x | draft=ollama/qwen3.5:9b"
+tokens_in = 16030
+tokens_out = 338
+sources = [
+  "https://cointelegraph.com/news/google-cloud-shuts-down-blockchain-node-services-institutional-push",
+  "https://telegram.me/cointelegraph",
+  "https://coinmarketcap.com/academy/article/google-cloud-blockchain-node-engine-shutdown-quicknode",
+]
