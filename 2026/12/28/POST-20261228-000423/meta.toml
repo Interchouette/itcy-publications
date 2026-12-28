@@ -1,0 +1,14 @@
+kind = "post"
+post_id = "POST-20261228-000423"
+draft_id = "DRAFT-20261228-000423"
+subject = "\"2027 will be a pivotal year for Rust\": three forces shaping Rust's next chapter"
+created_at = "2026-12-28T13:55:43.712223028+01:00"
+model = "load=short-load/cite+web+x | draft=ollama/qwen3.5:9b"
+tokens_in = 16148
+tokens_out = 301
+sources = [
+  "https://smallcultfollowing.com/babysteps/blog/2026/12/21/reflecting-on-2026",
+  "https://github.com/nikomatsakis",
+  "https://guenhter.github.io/githubstats",
+  "https://medium.com/code-systems/amazon-uses-ai-to-rewrite-java-in-r",
+]
