@@ -1,0 +1,14 @@
+kind = "post"
+post_id = "POST-20261228-000419"
+draft_id = "DRAFT-20261228-000419"
+subject = "agendelion Rust TUI by Orhun Parmaksız using Ratatui for AI coding agent sessions"
+created_at = "2026-12-28T12:59:21.500026325+01:00"
+model = "load=short-load/cite+web+x | draft=ollama/qwen3.5:9b"
+tokens_in = 15666
+tokens_out = 199
+sources = [
+  "https://github.com/orhun/agendelion",
+  "https://terminaltrove.com/blog/terminal-trove-talks-with-orhun-parmaksiz-ratatui",
+  "https://rustacean-station.org/episode/orhun-parmaksiz",
+  "https://rustlab.it/talks/cooking-up-with-tuis-with-ratatui",
+]
