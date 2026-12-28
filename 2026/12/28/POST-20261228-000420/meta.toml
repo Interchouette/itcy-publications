@@ -1,0 +1,14 @@
+kind = "post"
+post_id = "POST-20261228-000420"
+draft_id = "DRAFT-20261228-000420"
+subject = "Linux 7.5 merges experimental RXArray Rust module for kernel XArray data structure"
+created_at = "2026-12-28T13:03:42.079338310+01:00"
+model = "load=short-load/cite+web+x | draft=ollama/qwen3.5:9b"
+tokens_in = 16494
+tokens_out = 268
+sources = [
+  "https://www.phoronix.com/news/Linux-7.5-Rust",
+  "https://www.michaellarabel.com",
+  "https://lore.kernel.org/lkml/20261219193021.127562-1-ojeda@kernel.org",
+  "https://fosswire.org/news/linux-75-merges-core-rust-changes-adds-experimental-rxarray",
+]
