@@ -12,10 +12,10 @@ If you are a maintainer watching this dance, the lesson is clear: sometimes we t
 
 https://www.windowslatest.com/2026/12/29/google-engineers-are-rebuilding-chromes-tabs-address-bar-and-toolbar-in-rust-for-windows-11-and-mac-as-google-weighs-rust-against-a-web-based-ui
 
-Link: 0
+Link: 1
 0 = no link. /change_url DRAFT-20261230-000427 <0|1|2|3|4|5|url>
-1. https://www.linkedin.com/posts/rust-bytes-weekly_just-in-google-is-experimenting-with-rebuilding-activity-7543597265169494016-AXi3
-2. https://www.windowslatest.com/2026/12/29/google-engineers-are-rebuilding-chromes-tabs-address-bar-and-toolbar-in-rust-for-windows-11-and-mac-as-google-weighs-rust-against-a-web-based-ui
+1. https://www.windowslatest.com/2026/12/29/google-engineers-are-rebuilding-chromes-tabs-address-bar-and-toolbar-in-rust-for-windows-11-and-mac-as-google-weighs-rust-against-a-web-based-ui
+2. https://www.linkedin.com/posts/rust-bytes-weekly_just-in-google-is-experimenting-with-rebuilding-activity-7543597265169494016-AXi3
 3. https://gadgetsnow.indiatimes.com/tech-news/chromes-tabs-and-address-bar-are-being-rebuilt-in-rust-but-google-has-a-rival-plan/articleshow/137134155.cms
 4. https://windowsforum.com/news/google-tests-rust-and-webui-for-chromes-toolbar-rust-prototype-starts-slower-on-linux.458902
 5. https://forgepc.co.uk/news/chrome-rust-toolbar-tabs-address-bar-prototypes
