@@ -1,0 +1,15 @@
+kind = "post"
+post_id = "POST-20261230-000428"
+draft_id = "DRAFT-20261230-000428"
+subject = "Parcel 3 alpha rewritten in Rust"
+created_at = "2026-12-30T13:09:50.861199592+01:00"
+model = "load=short-load/cite+web+x | draft=ollama/qwen3.5:9b"
+tokens_in = 16155
+tokens_out = 326
+sources = [
+  "https://www.infoq.com/news/2026/12/parcel-3-alpha-rust",
+  "https://events.infoq.com",
+  "https://certification.qconferences.com/ai-engineering",
+  "https://v3.parceljs.org/blog/v3-alpha",
+  "https://mangodeveloper.com/articles/parcel-3-alpha-rust-rewrite-migration-from-parcel-2-what-changes-and-what-is-missing",
+]
