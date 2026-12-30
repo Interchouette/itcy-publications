@@ -10,7 +10,7 @@ Simultaneously, Google is weighing a web-based alternative using HTML, CSS, and 
 
 If you are a maintainer watching this dance, the lesson is clear: sometimes we trade milliseconds today for a decade of safer builds tomorrow. Neither approach has replaced Blink or V8 yet, and both remain disabled by default in Chromium code reviews, but the decision-making process itself is already reshaping how UI is built. 🦉
 
-https://www.linkedin.com/posts/rust-bytes-weekly_just-in-google-is-experimenting-with-rebuilding-activity-7543597265169494016-AXi3
+https://www.windowslatest.com/2026/12/29/google-engineers-are-rebuilding-chromes-tabs-address-bar-and-toolbar-in-rust-for-windows-11-and-mac-as-google-weighs-rust-against-a-web-based-ui
 
 Link: 0
 0 = no link. /change_url DRAFT-20261230-000427 <0|1|2|3|4|5|url>
