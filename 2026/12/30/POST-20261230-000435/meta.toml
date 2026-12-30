@@ -1,0 +1,15 @@
+kind = "post"
+post_id = "POST-20261230-000435"
+draft_id = "DRAFT-20261230-000435"
+subject = "Rust AI agent cold-starts in 55 ms on AWS Lambda"
+created_at = "2026-12-30T13:44:46.325330534+01:00"
+model = "load=short-load/cite+web+x | draft=ollama/qwen3.5:9b"
+tokens_in = 15426
+tokens_out = 271
+sources = [
+  "https://github.com/FrancescoXX/aws-strands-rust-lambda",
+  "https://www.nandann.com/blog/rust-aws-lambda-production-guide",
+  "https://shinyaz.com/en/blog/2026/03/13/lambda-rust-official-support-benchmark",
+  "https://www.thefuturist.co/a-rust-ai-agent-that-starts-in-50ms-on-aws-lambda",
+  "https://rustz2h.com/chapter_11_cloud_native_and_distributed_rust/series_04_serverless_and_edge_functions/rust_lambda_cold_starts",
+]
