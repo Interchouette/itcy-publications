@@ -1,0 +1,14 @@
+kind = "post"
+post_id = "POST-20261230-000424"
+draft_id = "DRAFT-20261230-000424"
+subject = "A 26-year-old GNU C library (glibc) local root bug"
+created_at = "2026-12-30T12:45:00.707627077+01:00"
+model = "load=short-load/cite+web+x | draft=ollama/qwen3.5:9b"
+tokens_in = 16319
+tokens_out = 286
+sources = [
+  "https://siliconangle.com/2026/12/29/26-year-old-gnu-c-library-bug-can-give-local-users-root-on-most-major-linux-distributions",
+  "https://www.thecube.net",
+  "https://thecuberesearch.com",
+  "https://www.quotemedia.com",
+]
