@@ -1,0 +1,15 @@
+kind = "post"
+post_id = "POST-20261230-000433"
+draft_id = "DRAFT-20261230-000433"
+subject = "Crypto hack losses hit a record 9 billion dollars in 2026"
+created_at = "2026-12-30T13:35:54.428612630+01:00"
+model = "load=short-load/cite+web+x | draft=ollama/qwen3.5:9b"
+tokens_in = 16485
+tokens_out = 221
+sources = [
+  "https://www.theblock.co/news/web3/2026-12-30-record-crypto-hack-in-2026-defillama-454701",
+  "https://thelatent.co",
+  "https://www.theblock.pro",
+  "https://www.lmaxdigital.com/overview",
+  "https://www.trmlabs.com/resources/blog/a-record-year-for-crypto-hacks-with-nearly-usd-9-billion-stolen",
+]
