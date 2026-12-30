@@ -1,0 +1,14 @@
+kind = "post"
+post_id = "POST-20261230-000434"
+draft_id = "DRAFT-20261230-000434"
+subject = "Open-weight models replace cloud LLMs"
+created_at = "2026-12-30T13:40:35.915927613+01:00"
+model = "load=short-load/cite+web+x | draft=ollama/qwen3.5:9b"
+tokens_in = 15634
+tokens_out = 298
+sources = [
+  "https://www.infoworld.com/article/4265419/open-weight-models-replace-cloud-llms.html",
+  "https://us.resources.infoworld.com",
+  "https://huggingface.co/blog/daya-shankar/open-source-llm-models-to-run-locally",
+  "https://arxiv.org/html/2509.18101v3",
+]
