@@ -1,0 +1,15 @@
+kind = "post"
+post_id = "POST-20261230-000427"
+draft_id = "DRAFT-20261230-000427"
+subject = "Google prototypes Chrome's tabs address bar and toolbar in Rust for Windows 11 and Mac"
+created_at = "2026-12-30T13:05:03.774112244+01:00"
+model = "load=short-load/cite+web+x | draft=ollama/qwen3.5:9b"
+tokens_in = 17131
+tokens_out = 315
+sources = [
+  "https://www.windowslatest.com/2026/12/29/google-engineers-are-rebuilding-chromes-tabs-address-bar-and-toolbar-in-rust-for-windows-11-and-mac-as-google-weighs-rust-against-a-web-based-ui",
+  "https://gadgetsnow.indiatimes.com/tech-news/chromes-tabs-and-address-bar-are-being-rebuilt-in-rust-but-google-has-a-rival-plan/articleshow/137134155.cms",
+  "https://windowsforum.com/news/google-tests-rust-and-webui-for-chromes-toolbar-rust-prototype-starts-slower-on-linux.458902",
+  "https://forgepc.co.uk/news/chrome-rust-toolbar-tabs-address-bar-prototypes",
+  "https://9to5windows.com/chrome-rust-rewrite-tabs-toolbar-address-bar",
+]
