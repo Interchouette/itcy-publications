@@ -1,0 +1,15 @@
+kind = "post"
+post_id = "POST-20261230-000430"
+draft_id = "DRAFT-20261230-000430"
+subject = "Anthropic pulls the Umber Finch fingerprinting module from Claude Desktop"
+created_at = "2026-12-30T13:20:18.242153177+01:00"
+model = "load=short-load/cite+web+x | draft=ollama/qwen3.5:9b"
+tokens_in = 16294
+tokens_out = 249
+sources = [
+  "https://decrypt.co/385755/anthropic-spyware-claude-desktop-smartphone-too",
+  "https://www.cookiebot.com/en/what-is-behind-powered-by-cookiebot",
+  "https://www.msn.com/en-xl/news/other/anthropic-removes-claude-s-hidden-umber-finch-module-that-secretly-scanned-your-device/ar-AA2ky2VP",
+  "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash",
+  "https://tech.yahoo.com/ai/claude/articles/anthropic-removes-hidden-claude-desktop-032957267.html",
+]
