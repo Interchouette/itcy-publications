@@ -1,0 +1,15 @@
+kind = "post"
+post_id = "POST-20261230-000432"
+draft_id = "DRAFT-20261230-000432"
+subject = "RustFS 1.1.0 ships S3 over RDMA in production"
+created_at = "2026-12-30T13:31:16.086632180+01:00"
+model = "load=short-load/cite+web+x | draft=ollama/qwen3.5:9b"
+tokens_in = 15462
+tokens_out = 247
+sources = [
+  "https://github.com/rustfs/rustfs/releases",
+  "https://rustfs.com/blog",
+  "https://llms3.com/node/rustfs",
+  "https://www.ithub.directory/storage/rustfs",
+  "https://dl.rustfs.com/rustfs",
+]
